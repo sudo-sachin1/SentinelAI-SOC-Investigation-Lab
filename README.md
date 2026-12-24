@@ -197,6 +197,11 @@ python -m unittest discover -s tests -v
 
 ## Project Demo Video
 
+
+https://github.com/user-attachments/assets/a6bd4a9f-ac85-4031-b0fe-ffc7f98cb6ac
+
+
+
 Watch the working demonstration of SentinelAI:
 
 [▶ Watch SentinelAI Demo](assets/sentinelai-demo.mp4)
