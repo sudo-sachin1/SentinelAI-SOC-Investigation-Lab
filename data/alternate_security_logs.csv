@@ -1,0 +1,6 @@
+id,event_time,user,client_ip,country_code,failed_logins,success,unknown_device,outbound_bytes
+ALT001,2026-12-24 02:15:00,aman,192.168.1.10,IN,7,1,1,500000
+ALT002,2026-12-24 10:30:00,rahul,192.168.1.20,IN,0,1,0,20000
+ALT003,2026-12-24 03:45:00,admin,103.50.10.20,US,6,1,1,4500000
+ALT004,2026-12-24 14:20:00,employee,192.168.1.30,IN,1,1,0,30000
+ALT005,2026-12-24 01:10:00,guest,172.16.0.15,IN,8,0,1,10000
